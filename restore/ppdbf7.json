@@ -15,13 +15,18 @@
   "Ashen Sky": 2,
   "Cragborn Pass": 3,
   "Lost Ground": 2,
-  "Darkening Road": 2
+  "Darkening Road": 2,
+  "The Hollow Crown": 2,
+  "Last Light": 3,
+  "Stand Together": 3,
+  "Edge of the Breach": 3,
+  "The First Breach": 1
  },
  "hard_stars": {},
  "heroes": {
-  "basic": 8,
-  "cannon": 5,
-  "frost": 7,
+  "basic": 9,
+  "cannon": 7,
+  "frost": 8,
   "wren": 1
  },
  "survey": {
@@ -30,6 +35,7 @@
   "keep_playing": "Ja",
   "q:why_lost": "Nej",
   "q:difficulty_12": "Lagom",
-  "q:story": "Lite"
+  "q:story": "Lite",
+  "q:difficulty_20": "Lagom"
  }
 }
